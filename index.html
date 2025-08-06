@@ -5,20 +5,86 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Harsh Singh | Electrical Engineer</title>
   <style>
-    body { font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; color: #333; }
-    header { background: #004080; color: white; padding: 2rem; text-align: center; }
-    nav { background: #003060; padding: 0.5rem; text-align: center; }
-    nav a { color: white; margin: 0 1rem; text-decoration: none; font-weight: bold; }
-    section { padding: 2rem; background: white; margin: 1rem auto; max-width: 900px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
-    h2 { color: #004080; }
-    ul { line-height: 1.8; }
-    footer { text-align: center; padding: 1rem; background: #004080; color: white; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #eef2f3, #8e9eab);
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #002244;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    nav {
+      background: #003366;
+      text-align: center;
+      padding: 1rem 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 1.5rem;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+    section {
+      max-width: 960px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #003366;
+      border-bottom: 2px solid #003366;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    ul {
+      padding-left: 1.5rem;
+    }
+    ul li {
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      background: #002244;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 0.5rem 0;
+      }
+      header h1 {
+        font-size: 2rem;
+      }
+    }
   </style>
 </head>
 <body>
   <header>
     <h1>Harsh Singh</h1>
-    <p>Diploma Electrical Engineer | PLC & Solar System Enthusiast</p>
+    <p>Diploma Electrical Engineer | PLC, Solar & Automation Enthusiast</p>
   </header>
   <nav>
     <a href="#about">About</a>
@@ -31,58 +97,51 @@
 
   <section id="about">
     <h2>About Me</h2>
-    <p>I am a highly motivated and detail-oriented Electrical Engineering graduate with hands-on experience in solar installations, maintenance of DG sets and electrical systems. Passionate about PLC, HMI, SCADA, and industrial automation. I aim to contribute meaningfully to innovative and sustainable projects.</p>
+    <p>I am an energetic and dedicated Electrical Engineer with hands-on experience in solar installation, control panels, and industrial electrical systems. I aim to contribute to smart automation and sustainable energy systems.</p>
   </section>
 
   <section id="education">
     <h2>Education</h2>
     <ul>
-      <li><strong>Diploma in Electrical Engineering</strong> - RGPV Bhopal (2022) - 7.2 CGPA</li>
-      <li><strong>Higher Secondary School</strong> - MP Board (2020) - 69%</li>
-      <li><strong>High School</strong> - MP Board (2018) - 74%</li>
+      <li>Diploma in Electrical Engineering – RGPV Bhopal – 7.2 CGPA (2022)</li>
+      <li>Higher Secondary – MP Board – 69% (2020)</li>
+      <li>High School – MP Board – 74% (2018)</li>
     </ul>
   </section>
 
   <section id="experience">
     <h2>Experience</h2>
     <ul>
-      <li><strong>Assistant Electrical Engineer</strong>, DIVIT ECOGREEN, Satna (Jan 2025 - Present)</li>
-      <ul>
-        <li>Electrical maintenance of DG sets, panels, and plant systems</li>
-        <li>Load calculations, cable selection, and team coordination</li>
-      </ul>
-      <li><strong>Solar Installation Supervisor</strong>, Alfa Solar, Satna (Jul 2023 - Jun 2024)</li>
-      <ul>
-        <li>Installed and maintained solar panels, inverters, and charge controllers</li>
-      </ul>
+      <li><strong>Assistant Electrical Engineer</strong> – DIVIT ECOGREEN, Satna (2025–Present)</li>
+      <li><strong>Solar Supervisor</strong> – Alfa Solar, Satna (2023–2024)</li>
     </ul>
   </section>
 
   <section id="skills">
     <h2>Skills</h2>
     <ul>
-      <li>Panel Design & Installation (LT, MCC, DB, Control Panels)</li>
-      <li>PLC, HMI, SCADA - Basic Knowledge</li>
-      <li>Star-Delta, DOL Starters, VFDs (ABB, Siemens, Yaskawa)</li>
-      <li>Load Calculation, Cable Sizing, Energy Audit</li>
-      <li>Testing Instruments (Multimeter, Megger, Clamp Meter)</li>
+      <li>Panel Design (LT, MCC, DB)</li>
+      <li>PLC, HMI, SCADA (Basic)</li>
+      <li>Motor Starters: Star-Delta, DOL</li>
+      <li>VFD: ABB, Siemens, Yaskawa</li>
       <li>AutoCAD Electrical, MS Office</li>
+      <li>Multimeter, Megger, Clamp Meter</li>
     </ul>
   </section>
 
   <section id="projects">
     <h2>Projects</h2>
     <ul>
-      <li><strong>Water Level Indicator</strong> – Reduced water loss by 50%</li>
-      <li><strong>VTS Controller</strong> – Arduino-based voice and sensor-based device controller</li>
+      <li><strong>Water Level Indicator:</strong> Prevented water wastage using level sensors</li>
+      <li><strong>VTS Controller:</strong> Arduino based voice, timer & sensor controlled system</li>
     </ul>
   </section>
 
   <section id="contact">
     <h2>Contact</h2>
-    <p>Email: <a href="mailto:harshsinghsta@gmail.com">harshsinghsta@gmail.com</a></p>
-    <p>Phone: 9302416957</p>
-    <p>Location: Satna, Madhya Pradesh</p>
+    <p><strong>Email:</strong> <a href="mailto:harshsinghsta@gmail.com">harshsinghsta@gmail.com</a></p>
+    <p><strong>Phone:</strong> 9302416957</p>
+    <p><strong>Location:</strong> Satna, Madhya Pradesh</p>
   </section>
 
   <footer>
